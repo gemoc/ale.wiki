@@ -1,2 +1,2 @@
 * Meetings
-** Kickoff
+  * Kickoff
