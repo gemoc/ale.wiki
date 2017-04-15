@@ -5,4 +5,4 @@ See the [Pad](https://pad.inria.fr/p/Cr1YXnsJixAHybpX)
 
 ### Notes
 
-TODO
+https://github.com/gemoc/ale-shared/wiki/kickoff
